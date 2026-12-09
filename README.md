@@ -1,0 +1,2 @@
+# Moje repo
+Pierwsza wersja.
